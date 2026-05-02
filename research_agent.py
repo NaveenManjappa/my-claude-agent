@@ -2,6 +2,8 @@ import asyncio
 import os
 import sys
 from dotenv import load_dotenv
+
+sys.stdout.reconfigure(encoding="utf-8")
 from claude_agent_sdk import (
     query,
     ClaudeAgentOptions,
