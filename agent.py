@@ -1,4 +1,4 @@
 import asyncio
-from research_agent import main
+from conversational_agent import main
 
 asyncio.run(main())
